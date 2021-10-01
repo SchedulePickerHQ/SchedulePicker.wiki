@@ -5,9 +5,8 @@
 1. 挿入したい予定の種類を選択
 1. 選択した予定が挿入される
 
-TODO: 一連の操作の gif を入れる
-
 # 設定
+<img width="636" alt="スクリーンショット 2021-10-01 22 18 24" src="https://user-images.githubusercontent.com/17245737/135627277-623136a2-e4bc-4caa-b8e7-b55b46b7d63e.png">
 
 ### メニューの表示
 
@@ -46,4 +45,8 @@ TODO: 一連の操作の gif を入れる
 
 ### Myグループ
 
-TODO
+設定画面で「Myグループの予定を取得する」にチェック✅を入れると、Myグループに追加したメンバーの予定を取得できるようになります。
+
+1. GaroonでMyグループを設定する([ヘルプ](https://jp.cybozu.help/g/ja/user/personal/mygroup.html))
+1. メニューから「Myグループを更新する」をクリックする
+1. メニューに1で設定したMyグループが表示される
