@@ -10,7 +10,7 @@
 - 非公開予定は「非公開予定」と表示されます
 
 # 設定
-<img width="636" alt="スクリーンショット 2021-10-01 22 18 24" src="https://user-images.githubusercontent.com/17245737/135627277-623136a2-e4bc-4caa-b8e7-b55b46b7d63e.png">
+<img width="540" alt="設定画面" src="https://user-images.githubusercontent.com/17245737/135627277-623136a2-e4bc-4caa-b8e7-b55b46b7d63e.png">
 
 ## メニューの表示
 
@@ -34,12 +34,9 @@
 - プレースホルダーを使用して挿入する予定を自分好みにカスタマイズすることができます。
 
 例：
-```
-#　日報
 
-[ {%TODAY%}の予定 ]
-{%TODAY_EVENTS%}
-```
+<img width="540" alt="設定画面のテンプレート設定例" src="https://user-images.githubusercontent.com/17245737/142363798-8e366a14-d9ad-42a8-a518-12c586fa92ba.png">
+
 
 プレースホルダーの一覧：
 |プレースホルダー|説明|
