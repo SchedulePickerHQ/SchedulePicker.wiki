@@ -39,3 +39,16 @@ example:
 <img width="540" alt="設定画面のテンプレート設定例" src="https://user-images.githubusercontent.com/17245737/142363798-8e366a14-d9ad-42a8-a518-12c586fa92ba.png">
 
 placeholders:
+
+|Placeholder|Description|
+|:---|:---|
+|{%TODAY%}|Today|
+|{%TOMORROW%}|Tomorrow|
+|{%YESTERDAY%}|Yesterday|
+|{%NEXT_BUSINESS_DAY%}|Next business day|
+|{%PREVIOUS_BUSINESS_DAY%}|Previous business day|
+|{%TODAY_EVENTS%}|Today events|
+|{%TOMORROW_EVENTS%}|Tomorrow events|
+|{%YESTERDAY_EVENTS%}|Yesterday events|
+|{%NEXT_BUSINESS_DAY_EVENTS%}|Next business day events|
+|{%PREVIOUS_BUSINESS_DAY_EVENTS%}|Previous business day events|
