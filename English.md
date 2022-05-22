@@ -11,6 +11,8 @@
 
 # Settings
 
+<img width="540" alt="設定画面" src="https://user-images.githubusercontent.com/17245737/135627277-623136a2-e4bc-4caa-b8e7-b55b46b7d63e.png">
+
 ## Contents displayed on menu
 
 - You can select contents on menu.
@@ -33,5 +35,7 @@ If "Pick the schedules of My Group" is checked in settings, you can insert the s
 - Placeholders are available for building your own template on inserting a schedule.
 
 example:
+
+<img width="540" alt="設定画面のテンプレート設定例" src="https://user-images.githubusercontent.com/17245737/142363798-8e366a14-d9ad-42a8-a518-12c586fa92ba.png">
 
 placeholders:
