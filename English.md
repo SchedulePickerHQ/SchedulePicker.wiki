@@ -1,1 +1,37 @@
-aaaa
+# How to use
+
+1. Right click on text area.
+1. Set a cursor on "ScheduePicker" from menu.
+1. Select a schedule to insert.
+1. The schedule will be inserted on the text area.
+
+### Note
+- If you install SchedulePicker but it doesn't work, restart or update your browser.
+- Private appointments is displayed as "Private appointment".
+
+# Settings
+
+## Contents displayed on menu
+
+- You can select contents on menu.
+
+## Markup language
+
+- You can select the markup language for inseting a schedule.
+- HTML and Markdown are available.
+
+## My Group
+
+If "Pick the schedules of My Group" is checked in settings, you can insert the schedules of My Group's members.
+
+1. Create My Group from Garoon settings ([help](https://jp.cybozu.help/g/en/user/personal/mygroup.html)).
+1. Click "Update My Group" on menu.
+1. Created My Group shows up on menu.
+
+## Templates
+
+- Placeholders are available for building your own template on inserting a schedule.
+
+example:
+
+placeholders:
