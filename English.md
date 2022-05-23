@@ -19,7 +19,7 @@
 
 ## Markup language
 
-- You can select the markup language for inseting a schedule.
+- You can select the markup language for inserting a schedule.
 - HTML and Markdown are available.
 
 ## My Group
