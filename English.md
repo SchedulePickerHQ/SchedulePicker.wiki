@@ -3,7 +3,6 @@
 1. Right click on text area.
 1. Set a cursor on "ScheduePicker" from menu.
 1. Select a schedule to insert.
-1. The schedule will be inserted on the text area.
 
 ### Note
 - If you install SchedulePicker but it doesn't work, restart or update your browser.
