@@ -38,7 +38,7 @@ placeholders:
 ## Markup language
 
 - You can select the markup language for inserting a schedule.
-- HTML and Markdown are available.
+- HTML, Markdown and Plane Text are available.
 
 ## My Group
 
