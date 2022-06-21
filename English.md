@@ -10,7 +10,7 @@
 
 # Settings
 
-<img width="540" alt="設定画面" src="https://user-images.githubusercontent.com/17245737/135627277-623136a2-e4bc-4caa-b8e7-b55b46b7d63e.png">
+<img width="560" alt="設定画面" src="https://user-images.githubusercontent.com/17245737/174770263-78b15b50-41b5-4e18-85ec-b436a19cb8e7.png">
 
 ## Contents displayed on menu
 
@@ -32,10 +32,6 @@ If "Pick the schedules of My Group" is checked in settings, you can insert the s
 ## Templates
 
 - Placeholders are available for building your own template on inserting a schedule.
-
-example:
-
-<img width="540" alt="設定画面のテンプレート設定例" src="https://user-images.githubusercontent.com/17245737/142363798-8e366a14-d9ad-42a8-a518-12c586fa92ba.png">
 
 placeholders:
 
