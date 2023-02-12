@@ -4,6 +4,8 @@
 1. Set a cursor on "ScheduePicker" from menu.
 1. Select a schedule to insert.
 
+![スクリーンショット 2023-02-12 19 27 31](https://user-images.githubusercontent.com/17245737/218305675-97167ed1-8ff0-48f0-99c1-e42dabb5e846.png)
+
 ### Note
 - If you install SchedulePicker but it doesn't work, restart or update your browser.
 - Private appointments is displayed as "Private appointment".
