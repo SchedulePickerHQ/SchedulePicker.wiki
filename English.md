@@ -12,7 +12,9 @@
 
 # Settings
 
-<img width="560" alt="設定画面" src="https://user-images.githubusercontent.com/17245737/174770263-78b15b50-41b5-4e18-85ec-b436a19cb8e7.png">
+1. Right click on text area.
+1. Set a cursor on "ScheduePicker" from menu.
+1. Select "Settings" item.
 
 ## Templates
 
@@ -42,10 +44,6 @@ placeholders:
 - You can select the markup language for inserting a schedule.
 - HTML, Markdown and Plane Text are available.
 
-## My Group
+## Filter settings
 
-If "Pick the schedules of My Group" is checked in settings, you can insert the schedules of My Group's members.
-
-1. Create My Group from Garoon settings ([help](https://jp.cybozu.help/g/en/user/personal/mygroup.html)).
-1. Click "Update My Group" on menu.
-1. Created My Group shows up on menu.
+- You can set the schedule to include a all day events when pasting a schedule.
