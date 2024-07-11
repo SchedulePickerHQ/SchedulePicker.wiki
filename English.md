@@ -46,4 +46,4 @@ placeholders:
 
 ## Filter settings
 
-- You can set the schedule to include a all day events when pasting a schedule.
+- You can set the schedule to include an all day event when pasting a schedule.
