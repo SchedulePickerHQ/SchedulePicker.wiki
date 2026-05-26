@@ -42,7 +42,7 @@ placeholders:
 ## Markup language
 
 - You can select the markup language for inserting a schedule.
-- HTML, Markdown and Plane Text are available.
+- HTML, Markdown and Plain Text are available.
 
 ## Filter settings
 
