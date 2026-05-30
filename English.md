@@ -33,15 +33,14 @@ placeholders:
 |{%NEXT_BUSINESS_DAY_EVENTS%}|Next business day events|
 |{%PREVIOUS_BUSINESS_DAY_EVENTS%}|Previous business day events|
 
-## Contents displayed on menu
+## Menus to display
 
-- You can select contents on menu.
+- You can select which items to show on the menu.
 
-## Markup language
+## Decoration
 
-- You can select the markup language for inserting a schedule.
-- HTML, Markdown and Plain Text are available.
+- You can choose between styled and plain formats.
 
-## Filter settings
+## Filter
 
-- You can set the schedule to include an all day event when pasting a schedule.
+- You can include all day events when pasting a schedule.
